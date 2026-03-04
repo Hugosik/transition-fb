@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>67</title>
+    <style>
+        a.styl0 {
+            padding: 10px 20px;
+            color: red;
+            text-decoration: none;
+            font-size: 300%;
+            border-radius: 20px;
+            background-color: yellowgreen;
+            display: inline-block;
+
+            transition-property: background-color, color; 
+            transition-duration: 2s;                       
+            transition-timing-function: ease-in-out;       
+            transition-delay: 0s;                          
+        }
+
+        a.styl0:visited {
+            color: purple;
+        }
+
+        a.styl0:hover {
+            background-color: red; 
+            color: black;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        a.styl1:link {
+            padding: 10px 20px;
+            color: brown;
+            text-decoration: none;
+            font-size: 300%;
+            border-radius: 20px;
+            background-color: peru;
+        }
+        a.styl1:hover { background-color: red; color: black; }
+
+        a.styl2:link {
+            color: orange;
+            text-decoration: none;
+            font-size: 300%;
+            padding: 10px 20px;
+            border-radius: 20px;
+            background-color: green;
+        }
+        a.styl2:hover { background-color: red; color: black; }
+
+        img { width: 120px; height: 120px; }
+
+        a.styl3 {
+            display: inline-block;
+            transition: opacity 0.5s linear; /* */
+        }
+
+        a.styl3:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="styl0" href="index.html">Hubert</a>
+            <a class="styl1" href="grzybek.png">DOTKNIJ GRZYBA</a>
+            <a class="styl2" href="grzybek.png">DOTKNIJ KAPELUSZA</a>
+            <a class="styl3" href="https://www.facebook.com/"> 
+                <img src="fb.png">
+            </a>
+        </nav>
+    </header>
+</body>
+</html>
